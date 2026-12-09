@@ -3654,7 +3654,7 @@ footer.site-foot:before{content:none}
       </div>
       <a href="clients.html" style="color:#b9bbbe" style-hover="color:#f4f4f2">Clients</a>
       <a href="stories.html" style="color:#b9bbbe" style-hover="color:#f4f4f2">Top Stories</a>
-      <a href="#faq" style="color:#b9bbbe" style-hover="color:#f4f4f2">FAQ</a>
+      <a href="faq.html" style="color:#b9bbbe" style-hover="color:#f4f4f2">FAQ</a>
     </nav>
     <div style="display:flex;gap:10px;flex-shrink:0">
       <a href="#contact" style="font-size:13px;font-weight:600;padding:9px 20px;border-radius:999px;background:#f4f4f2;color:#0b0b0c" style-hover="background:#c4c6c9;color:#0b0b0c">Contact Us</a>
@@ -3672,7 +3672,7 @@ footer.site-foot:before{content:none}
     <details class="home-services-mobile"><summary>Services</summary><div><details><summary>Public Relations</summary><div><a href="services.html#pr-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details><details><summary>Events &amp; Experiences</summary><div><a href="services/events/" sc-camel-on-click="{{ closeMenu }}">View Event Work</a></div></details><details><summary>Media Intelligence</summary><div><a href="services.html#monitoring-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details><details><summary>Social Media Management</summary><div><a href="services.html#social-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details><details><summary>Content &amp; Creative</summary><div><a href="services.html#content-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details><details><summary>Brand Activations</summary><div><a href="services.html#activations-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details><details><summary>Tech</summary><div><a href="services.html#tech-work" sc-camel-on-click="{{ closeMenu }}">View Our Work</a></div></details></div></details>
     <a href="clients.html" sc-camel-on-click="{{ closeMenu }}" style="padding:10px 0;color:#b9bbbe">Clients</a>
     <a href="stories.html" sc-camel-on-click="{{ closeMenu }}" style="padding:10px 0;color:#b9bbbe">Top Stories</a>
-    <a href="#faq" sc-camel-on-click="{{ closeMenu }}" style="padding:10px 0;color:#b9bbbe">FAQ</a>
+    <a href="faq.html" sc-camel-on-click="{{ closeMenu }}" style="padding:10px 0;color:#b9bbbe">FAQ</a>
     <div style="display:flex;gap:10px;margin-top:12px">
       <a href="#contact" style="font-size:14px;font-weight:600;padding:11px 22px;border-radius:999px;background:#f4f4f2;color:#0b0b0c">Contact Us</a>
       <a href="login.html" style="font-size:14px;padding:10px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.28)">Login</a>
@@ -3990,6 +3990,28 @@ footer.site-foot:before{content:none}
   </div>
 </section>
 
+<template id="home-faq-removed">
+  <style>
+    .faq-redesign{position:relative;overflow:hidden;padding:clamp(86px,12vw,150px) clamp(20px,5vw,72px);background:radial-gradient(circle at 82% 46%,rgba(255,89,35,.13),transparent 32%),#0b0b0c;border-top:1px solid rgba(255,255,255,.08)}
+    .faq-shell{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:clamp(44px,7vw,110px);align-items:center}
+    .faq-kicker{color:#ff5a2b;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase}.faq-title{margin:14px 0 18px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(48px,6vw,82px);line-height:.93;letter-spacing:-.035em}.faq-intro{max-width:570px;margin:0 0 32px;color:#aeb0b4;font-size:16px;line-height:1.7}
+    .faq-tabs{display:flex;gap:8px;overflow-x:auto;padding:0 0 20px;scrollbar-width:none}.faq-tabs::-webkit-scrollbar{display:none}.faq-tab{flex:0 0 auto;padding:10px 15px;border:1px solid rgba(255,255,255,.15);border-radius:999px;background:#151517;color:#c4c6ca;font:600 12px 'Hanken Grotesk',sans-serif}.faq-tab.active{border-color:#ff5a2b;background:#ff5a2b;color:#0b0b0c}
+    .faq-list{border-top:1px solid rgba(255,255,255,.14)}.faq-item{border-bottom:1px solid rgba(255,255,255,.14)}.faq-item summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 2px;color:#f4f4f2;font-size:clamp(17px,1.55vw,22px);font-weight:600;cursor:pointer;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'+';display:grid;place-items:center;width:28px;height:28px;flex:0 0 auto;border:1px solid rgba(255,255,255,.24);border-radius:50%;color:#ff6a38;font-size:19px;transition:transform .3s,background .3s}.faq-item[open] summary:after{transform:rotate(45deg);background:#ff5a2b;color:#090909;border-color:#ff5a2b}.faq-answer{max-width:610px;padding:0 48px 22px 2px;color:#aeb0b4;font-size:15px;line-height:1.7}
+    .faq-art{position:relative;min-height:520px;display:grid;place-items:center}.faq-art:before{content:'';position:absolute;width:72%;aspect-ratio:1;border:1px solid rgba(255,91,43,.22);border-radius:50%;box-shadow:0 0 80px rgba(255,91,43,.12),inset 0 0 80px rgba(255,91,43,.08)}.faq-art img{position:relative;z-index:1;width:min(100%,680px);height:auto;display:block;filter:drop-shadow(0 28px 42px rgba(0,0,0,.45));animation:faqFloat 5s ease-in-out infinite}@keyframes faqFloat{0%,100%{transform:translate3d(0,0,0) rotate(-.3deg)}50%{transform:translate3d(0,-14px,0) rotate(.35deg)}}
+    @media(max-width:900px){.faq-shell{grid-template-columns:1fr}.faq-art{min-height:360px;order:-1}.faq-art img{width:min(86%,620px)}}@media(max-width:560px){.faq-redesign{padding-left:18px;padding-right:18px}.faq-art{min-height:280px}.faq-title{font-size:45px}.faq-item summary{font-size:16px}}@media(prefers-reduced-motion:reduce){.faq-art img{animation:none}}
+  </style>
+  <div class="faq-shell"><div class="faq-copy">
+    <div class="faq-kicker">Answers, clearly delivered</div><h2 class="faq-title">Frequently Asked<br>Questions</h2><p class="faq-intro">Quick answers about timelines, reporting, content responsibility and publication.</p>
+    <div class="faq-tabs" aria-label="FAQ categories"><span class="faq-tab active">Turnaround</span><span class="faq-tab">Reporting</span><span class="faq-tab">Content Responsibility</span><span class="faq-tab">Image Guidelines</span><span class="faq-tab">Editorial Rights</span><span class="faq-tab">Publication &amp; Release</span></div>
+    <div class="faq-list">
+      <details class="faq-item" open><summary>How long does it take to draft content?</summary><div class="faq-answer">Drafting content takes a maximum of 24 hours.</div></details>
+      <details class="faq-item"><summary>How long does translation take?</summary><div class="faq-answer">Translation takes a maximum of 48 hours.</div></details>
+      <details class="faq-item"><summary>How quickly will online coverage appear?</summary><div class="faq-answer">Online coverage takes up to 48 hours.</div></details>
+      <details class="faq-item"><summary>What is the 21-Day Coverage timeline?</summary><div class="faq-answer">Full coverage will be rolled out over two weeks from the release date to fulfil the promised reach.</div></details>
+    </div>
+  </div><div class="faq-art" aria-hidden="true"><img src="assets/faq-illustration.png" alt=""></div></div>
+</template>
+
 <section id="contact" data-sec="contact" data-screen-label="08 CTA" style="position:relative;overflow:hidden;padding:clamp(120px,20vh,200px) 24px;text-align:center;background:#111113;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)">
   <div data-fade="0" style="position:relative;max-width:900px;margin:0 auto">
     <div style="font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#9a9ca0">Ready To Begin</div>
@@ -4039,7 +4061,7 @@ footer.site-foot:before{content:none}
           <a href="about.html">About</a>
           <a href="clients.html">Clients</a>
           <a href="stories.html">Top Stories</a>
-          <a href="index%20ht.html#faq">FAQ</a>
+          <a href="faq.html">FAQ</a>
         </div>
       </section>
       <section>
